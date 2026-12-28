@@ -54,7 +54,7 @@ Multi-platform publishing · AI captions · content calendar & bulk scheduling �
 
 ## My role
 
-Founder of TapCards LLC. I lead the product, backend & AI integration, SEO/growth engineering, deployment, and ops.
+Founder, TapCards LLC. I lead the product, backend & AI integration, SEO/growth engineering, deployment, and ops.
 
 ## More
 
